@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" font-family="Arial,sans-serif">
+<rect width="960" height="630" fill="#d8f1e9"/>
+<text x="60" y="82" fill="#06343b" font-weight="700" font-size="40" text-anchor="start">Bottle filling and capping</text>
+<rect x="39" y="425" width="882" height="80" fill="#06343b" rx="40"/>
+<rect x="56" y="441" width="848" height="48" fill="#356368" rx="24"/>
+<circle cx="86" cy="465" r="18" fill="#a6e3d5"/>
+<circle cx="86" cy="465" r="6" fill="#06343b"/>
+<circle cx="151.6" cy="465" r="18" fill="#a6e3d5"/>
+<circle cx="151.6" cy="465" r="6" fill="#06343b"/>
+<circle cx="217.2" cy="465" r="18" fill="#a6e3d5"/>
+<circle cx="217.2" cy="465" r="6" fill="#06343b"/>
+<circle cx="282.79999999999995" cy="465" r="18" fill="#a6e3d5"/>
+<circle cx="282.79999999999995" cy="465" r="6" fill="#06343b"/>
+<circle cx="348.4" cy="465" r="18" fill="#a6e3d5"/>
+<circle cx="348.4" cy="465" r="6" fill="#06343b"/>
+<circle cx="414" cy="465" r="18" fill="#a6e3d5"/>
+<circle cx="414" cy="465" r="6" fill="#06343b"/>
+<circle cx="479.59999999999997" cy="465" r="18" fill="#a6e3d5"/>
+<circle cx="479.59999999999997" cy="465" r="6" fill="#06343b"/>
+<circle cx="545.1999999999999" cy="465" r="18" fill="#a6e3d5"/>
+<circle cx="545.1999999999999" cy="465" r="6" fill="#06343b"/>
+<circle cx="610.8" cy="465" r="18" fill="#a6e3d5"/>
+<circle cx="610.8" cy="465" r="6" fill="#06343b"/>
+<circle cx="676.4" cy="465" r="18" fill="#a6e3d5"/>
+<circle cx="676.4" cy="465" r="6" fill="#06343b"/>
+<circle cx="742" cy="465" r="18" fill="#a6e3d5"/>
+<circle cx="742" cy="465" r="6" fill="#06343b"/>
+<circle cx="807.5999999999999" cy="465" r="18" fill="#a6e3d5"/>
+<circle cx="807.5999999999999" cy="465" r="6" fill="#06343b"/>
+<circle cx="873.1999999999999" cy="465" r="18" fill="#a6e3d5"/>
+<circle cx="873.1999999999999" cy="465" r="6" fill="#06343b"/>
+<path d="M65 199h65v70H65m65-35h46m-15-14 15 14-15 14" fill="none" stroke="#067869" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(205 419)">
+<path d="M-19 -145v30l-26 22v85q0 8 9 8h72q9 0 9-8v-85l-26-22v-30Z" fill="none" stroke="#06343b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(480 419)">
+<path d="M-19 -145v30l-26 22v85q0 8 9 8h72q9 0 9-8v-85l-26-22v-30Z" fill="none" stroke="#06343b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-38-82H38V-9H-38Z" fill="#189987" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(755 419)">
+<path d="M-19 -145v30l-26 22v85q0 8 9 8h72q9 0 9-8v-85l-26-22v-30Z" fill="none" stroke="#06343b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-38-82H38V-9H-38Z" fill="#189987" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-27" y="-161" width="54" height="20" fill="#ffb46d" rx="4"/>
+</g>
+<rect x="410" y="125" width="140" height="81" fill="#06343b" rx="11"/>
+<rect x="433" y="144" width="94" height="42" fill="#067869" rx="7"/>
+<rect x="463" y="201" width="34" height="31" fill="#06343b" rx="3"/>
+<path d="M480 239V335" fill="none" stroke="#067869" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 10"/>
+<rect x="680" y="119" width="150" height="35" fill="#06343b" rx="6"/>
+<rect x="739" y="147" width="32" height="57" fill="#067869" rx="0"/>
+<rect x="707" y="195" width="96" height="42" fill="#06343b" rx="8"/>
+<path d="M707 224v20m96-20v20" fill="none" stroke="#06343b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<text x="205" y="560" fill="#06343b" font-weight="650" font-size="33" text-anchor="middle">Load</text>
+<text x="480" y="560" fill="#06343b" font-weight="650" font-size="33" text-anchor="middle">Fill</text>
+<text x="755" y="560" fill="#06343b" font-weight="650" font-size="33" text-anchor="middle">Cap</text>
+</svg>

@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08383c">
+  <meta name="description" content="Elmahdi Laaliani, electrical engineering student at ENSET Mohammedia. Explore embedded systems, energy modeling and industrial control projects.">
+  <title>Elmahdi Laaliani | Engineering Portfolio</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <svg class="definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.6 1.5h16.8a2.1 2.1 0 0 1 2.1 2.1v16.8a2.1 2.1 0 0 1-2.1 2.1H3.6a2.1 2.1 0 0 1-2.1-2.1V3.6a2.1 2.1 0 0 1 2.1-2.1ZM5 9.5h3.1v9.7H5zM6.55 4.6a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6Zm3.6 4.9h2.95v1.33c.58-1.02 1.69-1.6 3.02-1.6 3.14 0 3.66 1.91 3.66 4.52v5.45h-3.07v-4.84c0-1.13-.02-2.56-1.59-2.56-1.61 0-1.87 1.22-1.87 2.49v4.91h-3.1z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.8Q6 2 8.4 3.6L20 11q1.5 1 0 2L8.4 20.4Q6 22 6 19.2Z"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+      <symbol id="i-wave" viewBox="0 0 24 24"><path d="M1 12h3l3-8 5 16 4-13 3 5h4"/></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+      <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+      <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5.5 5.5M7.5 10.5h6m-3-3v6"/></symbol>
+      <symbol id="i-fit" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5.5 5.5M7.5 10.5h6"/></symbol>
+      <symbol id="i-photos" viewBox="0 0 24 24"><rect x="6" y="2.75" width="15.5" height="14" rx="2.5"/><path d="M2.5 7v11c0 2 1 3 3 3h12M6 13l4-4 4 4 2-2 5 5"/><circle cx="16.5" cy="7" r=".8"/></symbol>
+      <!-- The portrait outline follows the original 1100px square photo. -->
+      <clipPath id="silhouette" clipPathUnits="objectBoundingBox">
+        <path transform="scale(.000909091)" d="M0 1100V1046 Q11 991 32 903 Q36 878 60 879 L338 760
+          Q369 742 388 700 L404 685 400 641 Q376 609 364 543 L363 520 Q342 520 336 481
+          C333 456 315 365 343 375 L352 381 345 328 Q344 295 334 274 Q318 255 327 222
+          Q334 163 381 116 Q398 102 421 94 Q474 57 534 63 Q581 54 610 72 Q697 93 735 173
+          Q755 214 747 259 L746 328 738 379 Q778 359 769 421 L757 484 Q752 522 730 521
+          Q721 584 692 632 L689 691 Q703 701 713 717 L738 760 975 854 Q1066 880 1072 901
+          L1100 1026V1100Z"/>
+      </clipPath>
+    </defs>
+  </svg>
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="#top" aria-label="Elmahdi Laaliani home">
+        <svg viewBox="0 0 66 33" aria-hidden="true"><path fill="#85f0cb" d="M6 1H34L29 8H4.5L6 1ZM3.8 12H26L21 19H11L9.8 24H24.5L19.5 31H0L3.8 12ZM36 1H45L39.9 24H55L50 31H23L31 20Z"/><circle cx="60" cy="27" r="4.5" fill="#85f0cb"/></svg>
+      </a>
+      <button class="menu" aria-label="Navigation menu" aria-controls="nav" aria-expanded="false" hidden><span></span><span></span></button>
+      <nav id="nav" aria-label="Main">
+        <a href="#work">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#credentials">Certifications</a>
+      </nav>
+      <a class="pill contact-link" href="#contact">Get in touch <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="wrap landing">
+        <div class="intro">
+          <a class="status" href="#contact"><span></span>Available for a 2027 PFE internship</a>
+          <h1 id="name"><span><span>Elmahdi</span></span> <span><span>Laaliani<i>.</i></span></span></h1>
+          <p class="lead">I’m an electrical engineering student at ENSET Mohammedia. I build embedded systems and simulate how machines respond to changing loads.</p>
+          <div class="actions">
+            <a class="pill primary" href="#work">Explore projects <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+            <a class="pill secondary" href="https://www.linkedin.com/in/elmahdi-laaliani/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg> LinkedIn</a>
+          </div>
+        </div>
+        <figure class="instrument">
+          <div class="dial">
+            <svg class="scale" viewBox="-260 -260 520 520" fill="none" aria-hidden="true">
+              <circle r="237" stroke="#519490" stroke-width=".85"/>
+              <circle r="218" stroke="#6fbbb1" stroke-width="1" stroke-dasharray="3 6"/>
+              <g class="ticks" stroke="#81cabe"></g>
+              <path stroke="#75c3b7" stroke-width="1.5" d="M-252 -168h14m-7-7v14M221 182h14m-7-7v14M229-155h12m-6-6v12M-233 141h12m-6-6v12"/>
+              <g class="rotor" fill="#85f0cb">
+                <circle cy="-237" r="5.5"/><circle cx="237" r="4"/><circle cx="-237" r="4"/>
+                <circle r="237" stroke="#85f0cb" stroke-width="2" stroke-dasharray="83 510 50 847" fill="none"/>
+              </g>
+            </svg>
+            <div class="portrait"><img src="assets/profile.jpg" width="1100" height="1100" alt="Elmahdi Laaliani in a navy suit and tie" fetchpriority="high"></div>
+          </div>
+          <canvas class="signal" aria-hidden="true"></canvas>
+          <figcaption><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Casablanca, Morocco</figcaption>
+          <button class="motion round" type="button" aria-label="Pause animation" title="Pause animation" hidden><svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg></button>
+        </figure>
+      </div>
+    </section>
+    <section class="wrap section work" id="work" aria-labelledby="project-title">
+      <div class="section-head">
+        <h2 id="project-title">Projects</h2>
+        <label class="search" hidden>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+          <input id="project-search" type="search" placeholder="Search projects" aria-label="Search projects or tools" autocomplete="off">
+        </label>
+        <div class="filters" role="group" aria-label="Filter projects" hidden>
+          <span class="selection"></span>
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" type="button" data-filter="embedded" aria-pressed="false">Embedded</button>
+          <button class="filter" type="button" data-filter="energy" aria-pressed="false">Energy</button>
+          <button class="filter" type="button" data-filter="automation" aria-pressed="false">Automation</button>
+          <button class="filter" type="button" data-filter="diagnostics" aria-pressed="false">Diagnostics</button>
+          <button class="filter" type="button" data-filter="lab" aria-pressed="false">Lab hardware</button>
+        </div>
+        <span class="sr-only" id="count" role="status"></span>
+      </div>
+      <div class="no-matches" hidden>
+        <p>No projects match your search and category.</p>
+        <button class="pill" type="button">Show all projects</button>
+      </div>
+      <div class="project-list">
+        <article class="project" data-category="lab">
+          <div class="cover">
+            <img src="assets/team.jpg" alt="The six ENSET students with their completed teaching bench" loading="lazy">
+            <button class="photos" aria-label="View 2 images of Electrical teaching bench" hidden><svg class="icon" aria-hidden="true"><use href="#i-photos"/></svg> 2</button>
+          </div>
+          <div class="card-copy">
+            <p class="meta">ENSET Mohammedia <span>Elec Expo Casablanca</span></p>
+            <h3><a href="#bench">Electrical teaching bench <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></h3>
+            <p class="excerpt">A shared lab setup for five engineering programs, with an interactive AC simulator.</p>
+          </div>
+          <div class="study" id="bench">
+            <div class="gallery">
+              <figure>
+                <a class="zoom" href="assets/team.jpg" aria-label="Enlarge Our project team at ENSET Mohammedia"><img loading="lazy" src="assets/team.jpg" alt="The six ENSET students with their completed teaching bench"></a>
+                <figcaption>Our project team at ENSET Mohammedia</figcaption>
+              </figure>
+              <figure>
+                <a class="zoom" href="assets/bench.jpg" aria-label="Enlarge The finished bench for polyphase systems labs"><img loading="lazy" src="assets/bench.jpg" alt="Our wired teaching bench with light bulbs, patch sockets, switches and a power meter"></a>
+                <figcaption>The finished bench for polyphase systems labs</figcaption>
+              </figure>
+            </div>
+            <div class="description">
+              <details id="demo">
+                <summary><svg class="icon" aria-hidden="true"><use href="#i-wave"/></svg> AC waveform simulator</summary>
+                <figure class="scope">
+                  <figcaption>AC waveforms <button class="run round" aria-label="Play simulated waveforms" title="Play simulated waveforms" hidden><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></button></figcaption>
+                  <canvas width="1120" height="640" aria-label="Sinusoidal voltages plotted over 40 milliseconds, with 120 degrees between phases in three-phase mode"></canvas>
+                  <div class="modes" role="group" aria-label="AC phases">
+                    <button data-phases="1" aria-pressed="false">Single-phase</button>
+                    <button data-phases="3" aria-pressed="true">Three-phase</button>
+                  </div>
+                  <label for="frequency">Frequency <output for="frequency">50 Hz</output></label>
+                  <input type="range" id="frequency" min="25" max="100" value="50" step="5">
+                  <p id="period" aria-live="polite">20 ms per cycle, 120° between phases</p>
+                </figure>
+              </details>
+              <p class="contrib"><strong>My work</strong> I represented ENSET at the 19th Elec Expo in Casablanca and demonstrated the bench our six-person team built.</p>
+              <p class="outcome"><strong>Result</strong> We delivered a working bench and lab manuals for five engineering programs. Students can measure power and test transformers on the same setup.</p>
+              <details>
+                <summary>How we built it</summary>
+                <p>We assessed feasibility, selected components, wired the bench and assembled the hardware. We also wrote lab manuals tailored to each program.</p>
+              </details>
+              <a class="post" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/posts/elmahdi-laaliani-bbab69351_innovation-engineering-electricalengineering-activity-7473314619172933632-_UD4">View the teaching bench on LinkedIn</a>
+              <div class="labs">
+                <strong>What students can investigate</strong>
+                <details>
+                  <summary>Power measurement</summary>
+                  <p>Measure voltage and current, then use the built-in power meter to examine power consumption.</p>
+                </details>
+                <details>
+                  <summary>Transformers</summary>
+                  <p>Compare how single-phase and three-phase transformers behave in lab tests.</p>
+                </details>
+                <details>
+                  <summary>Rectifiers and unbalanced loads</summary>
+                  <p>Study AC-to-DC conversion and compare currents when the load differs across phases.</p>
+                </details>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-category="automation">
+          <div class="cover">
+            <img src="assets/motor-speed.svg" alt="Simulated motor speed with and without a load estimate" loading="lazy">
+            <button class="photos" aria-label="View 2 images of Induction motor control" hidden><svg class="icon" aria-hidden="true"><use href="#i-photos"/></svg> 2</button>
+          </div>
+          <div class="card-copy">
+            <p class="meta">ENSET Mohammedia <span>Simulink</span></p>
+            <h3><a href="#motor">Induction motor control <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></h3>
+            <p class="excerpt">Comparing seven control setups under load and during a speed reversal.</p>
+          </div>
+          <div class="study" id="motor">
+            <div class="gallery">
+              <figure>
+                <a class="zoom" href="assets/motor-speed.svg" aria-label="Enlarge Speed during an 8 N·m load step"><img loading="lazy" src="assets/motor-speed.svg" width="960" alt="Simulated motor speed with and without a load estimate"></a>
+                <figcaption>Speed during an 8 N·m load step</figcaption>
+              </figure>
+              <figure>
+                <a class="zoom" href="assets/motor-reverse.svg" aria-label="Enlarge Speed reversal over 1.7 seconds"><img loading="lazy" src="assets/motor-reverse.svg" width="960" alt="Speed ramps to 120 rad/s and then reverses to −80 rad/s"></a>
+                <figcaption>Speed reversal over 1.7 seconds</figcaption>
+              </figure>
+            </div>
+            <div class="description">
+              <p><strong>The question</strong> Can a controller hold a motor at 120 rad/s when the load changes? I compared seven feedback configurations in Simulink, including two ways to estimate rotor flux and a Luenberger observer for speed.</p>
+              <p><strong>What changed</strong> Without a load estimate, the controller saw about 120 rad/s while the motor averaged <b>113.52 rad/s</b>. Including the load in the estimate brought the motor to <b>119.97 rad/s</b> over the same 0.74–0.79 s interval.</p>
+              <p><strong>Limits</strong> These simulations used ideal measurements and known motor parameters. Encoder noise and temperature effects remain untested.</p>
+              <ul class="tags"><li>MATLAB</li><li>Simulink</li><li>Field-oriented control</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-category="embedded diagnostics">
+          <div class="cover">
+            <img src="assets/brakes.jpg" alt="ESP32 breadboard prototype" loading="lazy">
+            <button class="photos" aria-label="View 2 images of Detecting disc brake wear on an ESP32" hidden><svg class="icon" aria-hidden="true"><use href="#i-photos"/></svg> 2</button>
+          </div>
+          <div class="card-copy">
+            <p class="meta">Capgemini Engineering <span>2025</span></p>
+            <h3><a href="#brakes">Detecting disc brake wear on an ESP32 <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></h3>
+            <p class="excerpt">Running a random forest on an ESP32 to classify simulated brake wear.</p>
+          </div>
+          <div class="study" id="brakes">
+            <div class="gallery">
+              <figure>
+                <a class="zoom" href="assets/brakes.jpg" aria-label="Enlarge ESP32 breadboard prototype"><img loading="lazy" src="assets/brakes.jpg" alt="ESP32 breadboard prototype"></a>
+                <figcaption>ESP32 breadboard prototype</figcaption>
+              </figure>
+              <figure>
+                <a class="zoom" href="assets/oled.jpg" aria-label="Enlarge Live OLED readings"><img loading="lazy" src="assets/oled.jpg" alt="Live OLED readings"></a>
+                <figcaption>Live OLED readings</figcaption>
+              </figure>
+            </div>
+            <div class="description">
+              <p class="contrib"><strong>My work</strong> I trained a random forest to classify wear as low, moderate or critical. I exported it to C++ and ran it on an ESP32 with simulated sensor inputs and an OLED display.</p>
+              <p class="outcome"><strong>Result</strong> The model classified <b>147 of 150 synthetic test cases correctly (98%)</b>. It caught all 19 critical cases and flagged one moderate case as critical. I tested the prototype with simulated inputs only.</p>
+              <ul class="tags"><li>Python</li><li>scikit-learn</li><li>C++</li><li>Random forest</li><li>ESP32</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-category="automation">
+          <div class="cover">
+            <img src="assets/line-cycle.svg" alt="Process schematic showing empty, filled and capped bottles on a conveyor" loading="lazy">
+            <button class="photos" aria-label="View 2 images of Automated bottling line" hidden><svg class="icon" aria-hidden="true"><use href="#i-photos"/></svg> 2</button>
+          </div>
+          <div class="card-copy">
+            <p class="meta">ENSET Mohammedia <span>PLC simulation</span></p>
+            <h3><a href="#bottling">Automated bottling line <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></h3>
+            <p class="excerpt">Coordinating bottle transfer, filling and capping on a Siemens S7-300.</p>
+          </div>
+          <div class="study" id="bottling">
+            <div class="gallery">
+              <figure>
+                <a class="zoom" href="assets/line-cycle.svg" aria-label="Enlarge The three stages of the production cycle"><img loading="lazy" src="assets/line-cycle.svg" width="960" alt="Process schematic showing empty, filled and capped bottles on a conveyor"></a>
+                <figcaption>The three stages of the production cycle</figcaption>
+              </figure>
+              <figure>
+                <a class="zoom" href="assets/bottling-simulation.jpg" aria-label="Enlarge Pneumatic simulation connected to the virtual PLC"><img loading="lazy" src="assets/bottling-simulation.jpg" width="960" alt="FluidSIM pneumatic circuit and S7-PLCSIM controller in run mode"></a>
+                <figcaption>Pneumatic simulation connected to the virtual PLC</figcaption>
+              </figure>
+            </div>
+            <div class="description">
+              <p><strong>The sequence</strong> My teammate and I designed the control sequence for an automatic filling and capping machine. We used GRAFCET to separate the operating modes, individual stations and emergency stop.</p>
+              <p><strong>Simulation</strong> We mapped the inputs and outputs of an S7-300 CPU 314C-2 DP and programmed the sequence in STEP 7. We linked PLCSIM to the pneumatic model in FluidSIM to test the cycle, missing caps and unexpected stops.</p>
+              <p><strong>Scope</strong> We validated the control logic in simulation. Physical commissioning remains a separate step.</p>
+              <ul class="tags"><li>STEP 7</li><li>Ladder logic</li><li>GRAFCET</li><li>PLCSIM</li><li>FluidSIM</li><li>AutoCAD Electrical</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-category="embedded">
+          <div class="cover">
+            <img src="assets/station-outdoors.jpg" alt="The finished weather station outdoors" loading="lazy">
+            <button class="photos" aria-label="View 2 images of Connected weather station" hidden><svg class="icon" aria-hidden="true"><use href="#i-photos"/></svg> 2</button>
+          </div>
+          <div class="card-copy">
+            <p class="meta">ENSET Mohammedia</p>
+            <h3><a href="#weather">Connected weather station <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></h3>
+            <p class="excerpt">An ESP32 prototype that displays local readings and sends them to Arduino Cloud.</p>
+          </div>
+          <div class="study" id="weather">
+            <div class="gallery">
+              <figure>
+                <a class="zoom" href="assets/station-outdoors.jpg" aria-label="Enlarge The finished weather station outdoors"><img loading="lazy" src="assets/station-outdoors.jpg" alt="The finished weather station outdoors"></a>
+                <figcaption>The finished weather station outdoors</figcaption>
+              </figure>
+              <figure>
+                <a class="zoom" href="assets/weather.jpg" aria-label="Enlarge Our weather station team"><img loading="lazy" src="assets/weather.jpg" alt="Our weather station team"></a>
+                <figcaption>Our weather station team</figcaption>
+              </figure>
+            </div>
+            <div class="description">
+              <p class="contrib"><strong>Team project</strong> I worked in a team of four on an ESP32 station that measures temperature, humidity and light.</p>
+              <p class="outcome"><strong>Result</strong> The prototype showed readings on a two-line LCD and sent them to Arduino Cloud for remote monitoring.</p>
+              <ul class="tags"><li>DHT11</li><li>LDR</li><li>I²C</li><li>KiCad</li></ul>
+              <a class="post" target="_blank" rel="noopener noreferrer" href="https://fr.linkedin.com/posts/elmahdi-laaliani_iot-g%C3%A9nie%C3%A9lectrique-automatisation-activity-7306810049778122752-6m9n">View the weather station on LinkedIn</a>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-category="diagnostics">
+          <div class="cover">
+            <img src="assets/bearing-accuracy.svg" alt="Classification accuracy for unseen fault severity. CNN 55%, LSTM 57%, random forest 42%." loading="lazy">
+            <button class="photos" aria-label="View 2 images of Bearing fault diagnosis" hidden><svg class="icon" aria-hidden="true"><use href="#i-photos"/></svg> 2</button>
+          </div>
+          <div class="card-copy">
+            <p class="meta">ENSET Mohammedia <span>Machine learning</span></p>
+            <h3><a href="#bearings">Bearing fault diagnosis <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></h3>
+            <p class="excerpt">Testing how well vibration classifiers recognize a fault size they have never seen.</p>
+          </div>
+          <div class="study" id="bearings">
+            <div class="gallery">
+              <figure>
+                <a class="zoom" href="assets/bearing-accuracy.svg" aria-label="Enlarge Mean test accuracy across three runs"><img loading="lazy" src="assets/bearing-accuracy.svg" width="960" alt="Classification accuracy for unseen fault severity. CNN 55%, LSTM 57%, random forest 42%."></a>
+                <figcaption>Mean test accuracy across three runs</figcaption>
+              </figure>
+              <figure>
+                <a class="zoom" href="assets/bearing-matrix.svg" aria-label="Enlarge 1D CNN confusion matrix for unseen fault severity"><img loading="lazy" src="assets/bearing-matrix.svg" width="960" alt="The CNN misclassified 2,767 of 2,802 outer-ring windows as inner-ring faults"></a>
+                <figcaption>1D CNN confusion matrix for unseen fault severity</figcaption>
+              </figure>
+            </div>
+            <div class="description">
+              <p><strong>Study design</strong> Our group studied bearing vibration recordings from Case Western Reserve University. We compared a 1D convolutional network, an LSTM and a random forest across four classes of bearing condition.</p>
+              <p><strong>Why the split matters</strong> The study reported at least 98.9% accuracy on random splits and later portions of the same recordings. When the test set used a fault size withheld from training, accuracy fell to <b>55% for the CNN, 57% for the LSTM and 42% for the random forest</b>.</p>
+              <p><strong>What I learned</strong> The CNN often confused inner and outer ring faults. Testing on unseen conditions exposed that weakness before any attempt at deployment.</p>
+              <ul class="tags"><li>CWRU</li><li>Vibration analysis</li><li>1D CNN</li><li>LSTM</li><li>Random forest</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-category="automation">
+          <div class="cover">
+            <img src="assets/lab-web.png" alt="S7-1215C web page with motor status, counter and start and stop buttons" loading="lazy">
+            <button class="photos" aria-label="View 4 images of Industrial supervision &amp; Industry 4.0" hidden><svg class="icon" aria-hidden="true"><use href="#i-photos"/></svg> 4</button>
+          </div>
+          <div class="card-copy">
+            <p class="meta">ENSET Mohammedia <span>Three practical labs</span></p>
+            <h3><a href="#supervision">Industrial supervision &amp; Industry 4.0 <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></h3>
+            <p class="excerpt">Testing conveyor control, web monitoring and PID tuning in three lab exercises.</p>
+          </div>
+          <div class="study" id="supervision">
+            <div class="gallery">
+              <figure>
+                <a class="zoom" href="assets/lab-wincc.png" aria-label="Enlarge TP1 · WinCC controls"><img loading="lazy" src="assets/lab-wincc.png" alt="WinCC panel showing the belt, limit switches and cycle count"></a>
+                <figcaption>TP1 · WinCC controls</figcaption>
+              </figure>
+              <figure>
+                <a class="zoom" href="assets/lab-web.png" aria-label="Enlarge TP2 · PLC web page"><img loading="lazy" src="assets/lab-web.png" alt="S7-1215C web page with motor status, counter and start and stop buttons"></a>
+                <figcaption>TP2 · PLC web page</figcaption>
+              </figure>
+              <figure>
+                <a class="zoom" href="assets/lab-mqtt.png" aria-label="Enlarge TP3 · MQTT in Node-RED"><img loading="lazy" src="assets/lab-mqtt.png" alt="Node-RED flow publishing simulated readings and sending them to a chart and gauge"></a>
+                <figcaption>TP3 · MQTT in Node-RED</figcaption>
+              </figure>
+              <figure>
+                <a class="zoom" href="assets/tank-traces.png" aria-label="Enlarge TP3 · Tank level tests"><img loading="lazy" src="assets/tank-traces.png" alt="Tank level and control signal for P, PI and PID settings in S7-PLCSIM"></a>
+                <figcaption>TP3 · Tank level tests</figcaption>
+              </figure>
+            </div>
+            <div class="description">
+              <p><strong>TP1 · Machine control</strong> My team programmed a conveyor to run at three speeds. We used WinCC to count cycles, display alarms and monitor the motor direction.</p>
+              <p><strong>TP2 · Web supervision</strong> We built a page on the S7-1215C’s web server with start and stop controls, motor status and a counter. We verified access from a phone on the same network.</p>
+              <p><strong>TP3 · Communication and control</strong> We streamed simulated sensor readings to a Node-RED dashboard over MQTT and tested OPC UA reads and writes. In a separate tank simulation, PID settled faster than PI (14.43 s vs. 18.06 s) with slightly more overshoot.</p>
+              <ul class="tags"><li>TIA Portal</li><li>WinCC</li><li>Node-RED</li><li>MQTT</li><li>OPC UA</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-category="energy">
+          <div class="cover">
+            <img src="assets/phase-current.svg" alt="RMS currents over two days, with the largest loads on phase L1" loading="lazy">
+            <button class="photos" aria-label="View 2 images of Power quality over 48 hours" hidden><svg class="icon" aria-hidden="true"><use href="#i-photos"/></svg> 2</button>
+          </div>
+          <div class="card-copy">
+            <p class="meta">ENSET Mohammedia <span>Field data</span></p>
+            <h3><a href="#quality">Power quality over 48 hours <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></h3>
+            <p class="excerpt">Tracing an imbalance across three phases using 288 ten-minute readings.</p>
+          </div>
+          <div class="study" id="quality">
+            <div class="gallery">
+              <figure>
+                <a class="zoom" href="assets/phase-current.svg" aria-label="Enlarge Current on each phase at 10-minute intervals"><img loading="lazy" src="assets/phase-current.svg" width="960" alt="RMS currents over two days, with the largest loads on phase L1"></a>
+                <figcaption>Current on each phase at 10-minute intervals</figcaption>
+              </figure>
+              <figure>
+                <a class="zoom" href="assets/harmonics.svg" aria-label="Enlarge Current distortion on phase L1"><img loading="lazy" src="assets/harmonics.svg" width="960" alt="L1 current distortion falls as load current rises, with observations grouped at 20 A"></a>
+                <figcaption>Current distortion on phase L1</figcaption>
+              </figure>
+            </div>
+            <div class="description">
+              <p><strong>The measurements</strong> Our team analyzed two days of three-phase measurements in MATLAB. We checked voltage, current, frequency, power factor and harmonic distortion.</p>
+              <p><strong>Where the load went</strong> L1 averaged <b>23.49 A</b>, compared with 10.00 A on L2 and 10.71 A on L3. The largest deviation from the three-phase mean was <b>59.4%</b>.</p>
+              <p><strong>Current distortion</strong> On L1, total harmonic distortion averaged 26.31% below 20 A and 14.15% at or above 20 A. Separating the readings by load helped explain the variation.</p>
+              <ul class="tags"><li>MATLAB</li><li>Power quality</li><li>Harmonics</li><li>THD</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-category="embedded">
+          <div class="cover">
+            <img src="assets/greenhouse.jpg" alt="Greenhouse enclosure and electronics" loading="lazy">
+            <button class="photos" aria-label="View 2 images of Smart greenhouse" hidden><svg class="icon" aria-hidden="true"><use href="#i-photos"/></svg> 2</button>
+          </div>
+          <div class="card-copy">
+            <p class="meta">EST Casablanca <span>Final project</span></p>
+            <h3><a href="#greenhouse">Smart greenhouse <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></h3>
+            <p class="excerpt">Automating irrigation and lighting with an ESP32 and a local web interface.</p>
+          </div>
+          <div class="study" id="greenhouse">
+            <div class="gallery">
+              <figure>
+                <a class="zoom" href="assets/greenhouse.jpg" aria-label="Enlarge Greenhouse enclosure and electronics"><img loading="lazy" src="assets/greenhouse.jpg" alt="Greenhouse enclosure and electronics"></a>
+                <figcaption>Greenhouse enclosure and electronics</figcaption>
+              </figure>
+              <figure>
+                <a class="zoom" href="assets/plants.jpg" aria-label="Enlarge Plants inside the completed prototype"><img loading="lazy" src="assets/plants.jpg" alt="Plants inside the completed prototype"></a>
+                <figcaption>Plants inside the completed prototype</figcaption>
+              </figure>
+            </div>
+            <div class="description">
+              <p class="contrib"><strong>My work</strong> I worked on every part of the prototype with my teammate, from researching sensors to wiring the ESP32 and programming the web interface.</p>
+              <p class="outcome"><strong>Result</strong> The prototype automated watering and lighting. Our web page showed soil moisture, light, temperature and the status of the pumps and lamps.</p>
+              <ul class="tags"><li>ESP32</li><li>C++</li><li>Wi-Fi</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-category="energy">
+          <div class="cover">
+            <img src="assets/buoy-generator.png" alt="Forces acting on a floating buoy connected to a seabed-mounted linear generator" loading="lazy">
+            <button class="photos" aria-label="View 3 images of Wave energy converter modeling" hidden><svg class="icon" aria-hidden="true"><use href="#i-photos"/></svg> 3</button>
+          </div>
+          <div class="card-copy">
+            <p class="meta">Capgemini Engineering <span>2026</span></p>
+            <h3><a href="#waves">Wave energy converter modeling <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></h3>
+            <p class="excerpt">Comparing conversion efficiency across three simulated sea conditions.</p>
+          </div>
+          <div class="study" id="waves">
+            <div class="gallery">
+              <figure>
+                <a class="zoom" href="assets/buoy-generator.png" aria-label="Enlarge Buoy and linear generator"><img loading="lazy" src="assets/buoy-generator.png" alt="Forces acting on a floating buoy connected to a seabed-mounted linear generator"></a>
+                <figcaption>Buoy and linear generator</figcaption>
+              </figure>
+              <figure>
+                <a class="zoom" href="assets/seas.png" aria-label="Enlarge Mechanical power across sea states"><img loading="lazy" src="assets/seas.png" alt="Mechanical power across sea states"></a>
+                <figcaption>Mechanical power across sea states</figcaption>
+              </figure>
+              <figure>
+                <a class="zoom" href="assets/wave-simulink.png" aria-label="Enlarge Simulink model showing how wave forces drive the buoy and generate electrical current."><img loading="lazy" src="assets/wave-simulink.png" alt="Simulink blocks for wave excitation, buoy motion and linear generator current under three sea conditions"></a>
+                <figcaption>Simulink model showing how wave forces drive the buoy and generate electrical current.</figcaption>
+              </figure>
+            </div>
+            <div class="description">
+              <p class="contrib"><strong>My work</strong> I built a MATLAB/Simulink model of a floating buoy and its linear generator. I compared the electrical output with the incoming wave power across three simulated sea conditions.</p>
+              <p class="outcome"><strong>Result</strong> The buoy resonated at the predicted period of <b>4.87 seconds</b>. Mean overall conversion efficiency was <b>47.78%</b> in regular waves, <b>47.40%</b> under JONSWAP and <b>44.20%</b> under Pierson–Moskowitz.</p>
+              <ul class="tags"><li>MATLAB</li><li>Simulink</li><li>Energy systems</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-category="embedded">
+          <div class="cover">
+            <img src="assets/response-times.svg" alt="Data-task response dropped from 175 to 100 ms under priority inheritance, while radio and camera responses took longer" loading="lazy">
+            <button class="photos" aria-label="View 2 images of Real-time task scheduling" hidden><svg class="icon" aria-hidden="true"><use href="#i-photos"/></svg> 2</button>
+          </div>
+          <div class="card-copy">
+            <p class="meta">ENSET Mohammedia <span>Cheddar</span></p>
+            <h3><a href="#scheduling">Real-time task scheduling <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></h3>
+            <p class="excerpt">Investigating a missed deadline in a model of the Mars Pathfinder task set.</p>
+          </div>
+          <div class="study" id="scheduling">
+            <div class="gallery">
+              <figure>
+                <a class="zoom" href="assets/response-times.svg" aria-label="Enlarge Response times against deadlines over a five-second trace"><img loading="lazy" src="assets/response-times.svg" width="960" alt="Data-task response dropped from 175 to 100 ms under priority inheritance, while radio and camera responses took longer"></a>
+                <figcaption>Response times against deadlines over a five-second trace</figcaption>
+              </figure>
+              <figure>
+                <a class="zoom" href="assets/processor-load.svg" aria-label="Enlarge Two-processor scheduling exercise"><img loading="lazy" src="assets/processor-load.svg" width="960" alt="One CPU was initially overloaded at 147%. Redistributing the tasks gave 80% and 72% utilization."></a>
+                <figcaption>Two-processor scheduling exercise</figcaption>
+              </figure>
+            </div>
+            <div class="description">
+              <p><strong>The missed deadline</strong> My teammate and I studied a seven-task model in Cheddar. A low-priority task held a shared resource while other tasks ran. The data task took 175 ms to respond, missing its 125 ms deadline by 50 ms.</p>
+              <p><strong>The trade-off</strong> With priority inheritance, the worst data-task response in the five-second trace fell to <b>100 ms</b>. Radio and camera tasks took longer, but both still met their deadlines.</p>
+              <p><strong>A second test</strong> We also reassigned five tasks across two processors of different speeds. Moving the two heaviest tasks to the faster processor brought utilization to about 80% and 72%.</p>
+              <ul class="tags"><li>Cheddar</li><li>Real-time systems</li><li>Rate monotonic</li><li>Priority inheritance</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-category="automation">
+          <div class="cover">
+            <img src="assets/compressed-air.jpg" alt="Illustration of the air compressor, storage tank and dryer connected by piping" loading="lazy">
+            <button class="photos" aria-label="View 2 images of Industrial compressor load sharing" hidden><svg class="icon" aria-hidden="true"><use href="#i-photos"/></svg> 2</button>
+          </div>
+          <div class="card-copy">
+            <p class="meta">ENOSIS Group <span>2024</span></p>
+            <h3><a href="#compressors">Industrial compressor load sharing <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></h3>
+            <p class="excerpt">Sharing the workload across three compressors using tank pressure and operating hours.</p>
+          </div>
+          <div class="study" id="compressors">
+            <div class="gallery">
+              <figure>
+                <a class="zoom" href="assets/compressed-air.jpg" aria-label="Enlarge Compressor, tank and dryer"><img loading="lazy" src="assets/compressed-air.jpg" alt="Illustration of the air compressor, storage tank and dryer connected by piping"></a>
+                <figcaption>Compressor, tank and dryer</figcaption>
+              </figure>
+              <figure>
+                <a class="zoom" href="assets/compressor-control.png" aria-label="Enlarge PLC logic and compressor controls"><img loading="lazy" src="assets/compressor-control.png" alt="Delta ISPSoft ladder logic alongside the HMI emulator with controls for three compressors"></a>
+                <figcaption>PLC logic and compressor controls</figcaption>
+              </figure>
+            </div>
+            <div class="description">
+              <p class="contrib"><strong>My work</strong> I worked on every stage with my teammate. We researched load sharing, programmed the Delta DVP-SX2 PLC and built the operator interface for three Atlas Copco compressors. I configured Modbus over RS-485 between the PLC and the equipment.</p>
+              <p class="outcome"><strong>Result</strong> The design uses tank pressure and operating hours to select compressors. The HMI emulator shows pressure, loaded hours and idle hours for each unit.</p>
+              <ul class="tags"><li>Delta PLC</li><li>DOPSoft</li><li>Modbus</li><li>RS-485</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-category="embedded">
+          <div class="cover">
+            <img src="assets/avr-memory.svg" alt="The first ten bytes of a 30-byte array include both 0xFF and 0x00" loading="lazy">
+            <button class="photos" aria-label="View 2 images of AVR assembly and memory" hidden><svg class="icon" aria-hidden="true"><use href="#i-photos"/></svg> 2</button>
+          </div>
+          <div class="card-copy">
+            <p class="meta">ENSET Mohammedia <span>Microcontrollers</span></p>
+            <h3><a href="#avr">AVR assembly and memory <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></h3>
+            <p class="excerpt">Following bytes through SRAM and registers on a simulated ATmega328P.</p>
+          </div>
+          <div class="study" id="avr">
+            <div class="gallery">
+              <figure>
+                <a class="zoom" href="assets/avr-memory.svg" aria-label="Enlarge Minimum and maximum register values for the test list"><img loading="lazy" src="assets/avr-memory.svg" width="960" alt="The first ten bytes of a 30-byte array include both 0xFF and 0x00"></a>
+                <figcaption>Minimum and maximum register values for the test list</figcaption>
+              </figure>
+              <figure>
+                <a class="zoom" href="assets/avr-count.svg" aria-label="Enlarge Scanning a list until its end marker"><img loading="lazy" src="assets/avr-count.svg" width="960" alt="Five data bytes followed by a 0x09 marker, leaving the count at five"></a>
+                <figcaption>Scanning a list until its end marker</figcaption>
+              </figure>
+            </div>
+            <div class="description">
+              <p><strong>Inside the microcontroller</strong> My teammate and I wrote seven AVR assembly exercises for the ATmega328P. We used the X and Y pointers to copy memory blocks, insert and remove bytes, and search lists.</p>
+              <p><strong>Two test cases</strong> In one exercise, a 0x09 marker ended the list after five bytes. In another, a single pass through 30 unsigned values tracked the minimum in R3 and the maximum in R4.</p>
+              <p><strong>Verification</strong> We stepped through the programs in a simulator and compared register and memory contents with the expected values.</p>
+              <ul class="tags"><li>ATmega328P</li><li>AVR assembly</li><li>SRAM</li><li>Microchip Studio</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-category="automation">
+          <div class="cover">
+            <img src="assets/bus.png" alt="AS-i network architecture" loading="lazy">
+            <button class="photos" aria-label="View 2 images of Three-floor elevator control" hidden><svg class="icon" aria-hidden="true"><use href="#i-photos"/></svg> 2</button>
+          </div>
+          <div class="card-copy">
+            <p class="meta">ENSET Mohammedia</p>
+            <h3><a href="#elevator">Three-floor elevator control <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></h3>
+            <p class="excerpt">Mapping elevator sensors and actuators to six AS-i modules in TIA Portal.</p>
+          </div>
+          <div class="study" id="elevator">
+            <div class="gallery">
+              <figure>
+                <a class="zoom" href="assets/bus.png" aria-label="Enlarge AS-i network architecture"><img loading="lazy" src="assets/bus.png" alt="AS-i network architecture"></a>
+                <figcaption>AS-i network architecture</figcaption>
+              </figure>
+              <figure>
+                <a class="zoom" href="assets/grafcet-po.png" aria-label="Enlarge GRAFCET – Partie Opérative (P.O.)"><img loading="lazy" src="assets/grafcet-po.png" alt="GRAFCET – Partie Opérative (P.O.)"></a>
+                <figcaption>GRAFCET – Partie Opérative (P.O.)</figcaption>
+              </figure>
+            </div>
+            <div class="description">
+              <p class="contrib"><strong>Team project</strong> My teammate and I mapped the elevator’s sensors and actuators to six AS-i modules in TIA Portal.</p>
+              <p class="outcome"><strong>Result</strong> We migrated the control program to the new addresses while preserving its GRAFCET operating sequence.</p>
+              <ul class="tags"><li>Siemens S7-1200</li><li>AS-Interface</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="project" data-category="energy">
+          <div class="cover">
+            <img src="assets/power-flow.svg" alt="Bus voltage falls as the load increases. Last converged point at 52.46 MW." loading="lazy">
+            <button class="photos" aria-label="View 2 images of Power flow and voltage stability" hidden><svg class="icon" aria-hidden="true"><use href="#i-photos"/></svg> 2</button>
+          </div>
+          <div class="card-copy">
+            <p class="meta">ENSET Mohammedia <span>PowerWorld</span></p>
+            <h3><a href="#powerflow">Power flow and voltage stability <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></h3>
+            <p class="excerpt">Finding the load at which a two-bus power flow stops converging.</p>
+          </div>
+          <div class="study" id="powerflow">
+            <div class="gallery">
+              <figure>
+                <a class="zoom" href="assets/power-flow.svg" aria-label="Enlarge Two-bus voltage curve from the PowerWorld exports"><img loading="lazy" src="assets/power-flow.svg" width="960" alt="Bus voltage falls as the load increases. Last converged point at 52.46 MW."></a>
+                <figcaption>Two-bus voltage curve from the PowerWorld exports</figcaption>
+              </figure>
+              <figure>
+                <a class="zoom" href="assets/five-bus.jpg" aria-label="Enlarge Power flow in the five-bus case"><img loading="lazy" src="assets/five-bus.jpg" width="960" alt="Five-bus network with an 800 MW load at bus 2"></a>
+                <figcaption>Power flow in the five-bus case</figcaption>
+              </figure>
+            </div>
+            <div class="description">
+              <p><strong>Network models</strong> Our team studied two-, three- and five-bus networks in PowerWorld. We adjusted transformer taps and compared Gauss–Seidel and Newton–Raphson solutions.</p>
+              <p><strong>Load sweep</strong> For the two-bus case, we held the source voltage at 1 per unit and increased a constant-power load with zero reactive demand. The solver converged at <b>52.46 MW</b>, with a receiving voltage of 0.5908 per unit. It failed to converge at 52.47 MW.</p>
+              <p><strong>Interpretation</strong> The last converged point describes the numerical test. The model also has generator and line ratings that constrain operation.</p>
+              <div class="grid-test" hidden>
+                <label for="load">Explore the load sweep</label>
+                <input id="load" type="range" min="0" max="55" value="18" step="1">
+                <output for="load" id="voltage"></output>
+              </div>
+              <ul class="tags"><li>PowerWorld</li><li>Newton–Raphson</li><li>Gauss–Seidel</li><li>Voltage stability</li></ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="wrap section experience" id="experience">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <article>
+          <time>Jul — Aug 2026</time>
+          <div>
+            <h3><a href="#waves" class="related" aria-label="Capgemini Engineering, Jul — Aug 2026, view project">Capgemini Engineering <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></h3>
+            <p class="role">Modeling and simulation intern (PFA), Casablanca</p>
+            <p>I coupled a buoy and linear generator in Simulink and checked the predicted 4.87-second resonance period.</p>
+          </div>
+        </article>
+        <article>
+          <time>Jul — Aug 2025</time>
+          <div>
+            <h3><a href="#brakes" class="related" aria-label="Capgemini Engineering, Jul — Aug 2025, view project">Capgemini Engineering <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></h3>
+            <p class="role">Embedded systems intern, Casablanca</p>
+            <p>I deployed a brake wear classifier on an ESP32. It classified 147 of 150 simulated cases correctly.</p>
+          </div>
+        </article>
+        <article>
+          <time>Apr — Jun 2024</time>
+          <div>
+            <h3><a href="#compressors" class="related" aria-label="ENOSIS Group (AMA Détergent), Apr — Jun 2024, view project">ENOSIS Group (AMA Détergent) <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a></h3>
+            <p class="role">Automation and maintenance intern, Jorf Lasfar</p>
+            <p>I programmed the compressor controller and restored a labeling machine to service by replacing a proximity sensor that was incompatible with its PLC input.</p>
+          </div>
+        </article>
+        <article>
+          <time>Jul — Aug 2023</time>
+          <div>
+            <h3>I3E Power</h3>
+            <p class="role">Electrical engineering intern, Bouskoura</p>
+            <p>I wired cabinets for a prefabricated transformer substation from circuit diagrams, inspected connections and ran continuity tests.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="wrap section about" id="about">
+      <div class="about-intro">
+        <h2>About me</h2>
+        <p>I started out wiring electrical cabinets in Bouskoura. A year later, I was programming a controller to share the workload across three industrial compressors in Jorf Lasfar.</p>
+        <p>Today I work on what happens between a sensor reading and a decision. Can a controller estimate motor speed under load? Can a model recognize a type of wear it hasn’t seen before?</p>
+        <h3>Education</h3>
+        <div class="education">
+          <strong>ENSET Mohammedia</strong><span>State engineering degree in Electrical Engineering and Industrial Systems Control (GECSI), expected 2027</span>
+          <strong>EST Casablanca</strong><span>2022–2024, DUT in Electrical Engineering, Industrial Electronics and Computing</span>
+        </div>
+      </div>
+      <div class="skills">
+        <h3>Technical toolkit</h3>
+        <dl>
+          <div>
+            <dt>Programming</dt>
+            <dd>C, C++, Python, scikit-learn, VHDL, AVR assembly</dd>
+          </div>
+          <div>
+            <dt>Embedded &amp; protocols</dt>
+            <dd>ESP32, ATmega328P, CAN, UART, I²C, SPI, Modbus, RS-485</dd>
+          </div>
+          <div>
+            <dt>Modeling &amp; automation</dt>
+            <dd>MATLAB/Simulink, PowerWorld, TIA Portal, STEP 7, ISPSoft, DOPSoft</dd>
+          </div>
+          <div>
+            <dt>Development &amp; design</dt>
+            <dd>SolidWorks, KiCad, Proteus, Arduino IDE, MPLAB X, ModelSim</dd>
+          </div>
+          <div>
+            <dt>Languages</dt>
+            <dd>Arabic (native), English (intermediate to advanced), French (intermediate)</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+    <section class="wrap section credentials" id="credentials">
+      <h2>Certifications</h2>
+      <article>
+        <time datetime="2026-12-06">6 December 2026</time>
+        <div>
+          <h3>Simscape Battery Onramp</h3>
+          <p>MathWorks</p>
+        </div>
+      </article>
+      <article>
+        <time datetime="2026-04-23">23 April 2026</time>
+        <div>
+          <h3>Supervised Machine Learning: Regression and Classification</h3>
+          <p>DeepLearning.AI and Stanford University</p>
+          <a href="https://coursera.org/verify/4ZHPED5A7BKH">Verify on Coursera <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+        </div>
+      </article>
+    </section>
+    <section class="contact" id="contact">
+      <div class="wrap connect">
+        <div>
+          <h2>Let's work together.</h2>
+          <p>I'm looking for a PFE internship for 2027 in embedded AI, intelligent battery management, simulation or industrial control.</p>
+        </div>
+        <div class="contact-options">
+          <div class="actions">
+            <a class="pill primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=elmahdilaaliani%40gmail.com" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> Email me</a>
+            <a class="pill secondary" href="https://www.linkedin.com/in/elmahdi-laaliani/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg> LinkedIn</a>
+          </div>
+          <div class="email">
+            <a href="mailto:elmahdilaaliani@gmail.com">elmahdilaaliani@gmail.com</a>
+            <button class="round copy" aria-label="Copy email address" title="Copy email address" hidden><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg></button>
+            <span role="status"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap"><span>© 2026 Elmahdi Laaliani</span><a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a></div>
+  </footer>
+  <dialog class="mail-dialog" aria-labelledby="mail-title" aria-describedby="mail-note">
+    <div class="mail-inner">
+      <div class="mail-heading">
+        <h2 id="mail-title">Email Elmahdi</h2>
+        <button class="round close" autofocus aria-label="Close email options"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <p id="mail-note">Choose where to write your email, or copy the address.</p>
+      <div class="mail-apps">
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=elmahdilaaliani%40gmail.com" target="_blank" rel="noopener noreferrer">Open Gmail <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+        <a href="https://outlook.live.com/mail/0/deeplink/compose?to=elmahdilaaliani%40gmail.com" target="_blank" rel="noopener noreferrer">Open Outlook <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+        <a href="mailto:elmahdilaaliani@gmail.com">Open my email app <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
+      </div>
+      <div class="mail-address">
+        <input type="text" aria-label="Elmahdi’s email address" readonly value="elmahdilaaliani@gmail.com">
+        <button class="copy round" aria-label="Copy email address" title="Copy email address"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg></button>
+        <span role="status"></span>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="project-dialog" aria-labelledby="project-name">
+    <div class="dialog-bar">
+      <h2 id="project-name"></h2>
+      <button class="round close" autofocus aria-label="Close project"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="case-body"></div>
+  </dialog>
+  <dialog class="lightbox" aria-label="Project gallery">
+    <div class="viewer">
+      <div class="viewer-tools">
+        <button class="round magnify" aria-label="Zoom in" title="Zoom in"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></button>
+        <button class="round close" autofocus aria-label="Close gallery"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="photo"><img alt=""></div>
+      <div class="viewer-bar">
+        <button class="round prev" aria-label="Previous image"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+        <p aria-live="polite"></p>
+        <button class="round next" aria-label="Next image"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

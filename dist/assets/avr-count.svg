@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" font-family="Arial,sans-serif">
+<rect width="960" height="630" fill="#06343b"/>
+<text x="54" y="67" fill="#f2fdfa" font-weight="700" font-size="38" text-anchor="start">Reading a byte list</text>
+<text x="55" y="117" fill="#bcddd8" font-weight="500" font-size="26" text-anchor="start">The marker terminates the loop.</text>
+<rect x="54" y="201" width="121" height="95" fill="#27545b" rx="10"/>
+<text x="114" y="262" fill="#f2fdfa" font-weight="700" font-size="39" text-anchor="middle">AA</text>
+<text x="114" y="345" fill="#79f1c8" font-weight="600" font-size="23" text-anchor="middle">R5 = 1</text>
+<rect x="198" y="201" width="121" height="95" fill="#27545b" rx="10"/>
+<text x="258" y="262" fill="#f2fdfa" font-weight="700" font-size="39" text-anchor="middle">BB</text>
+<text x="258" y="345" fill="#79f1c8" font-weight="600" font-size="23" text-anchor="middle">R5 = 2</text>
+<rect x="342" y="201" width="121" height="95" fill="#27545b" rx="10"/>
+<text x="402" y="262" fill="#f2fdfa" font-weight="700" font-size="39" text-anchor="middle">CC</text>
+<text x="402" y="345" fill="#79f1c8" font-weight="600" font-size="23" text-anchor="middle">R5 = 3</text>
+<rect x="486" y="201" width="121" height="95" fill="#27545b" rx="10"/>
+<text x="546" y="262" fill="#f2fdfa" font-weight="700" font-size="39" text-anchor="middle">DD</text>
+<text x="546" y="345" fill="#79f1c8" font-weight="600" font-size="23" text-anchor="middle">R5 = 4</text>
+<rect x="630" y="201" width="121" height="95" fill="#27545b" rx="10"/>
+<text x="690" y="262" fill="#f2fdfa" font-weight="700" font-size="39" text-anchor="middle">EE</text>
+<text x="690" y="345" fill="#79f1c8" font-weight="600" font-size="23" text-anchor="middle">R5 = 5</text>
+<rect x="774" y="201" width="121" height="95" fill="#ffb46d" rx="10"/>
+<text x="834" y="262" fill="#06343b" font-weight="700" font-size="39" text-anchor="middle">09</text>
+<text x="834" y="345" fill="#ffb46d" font-weight="600" font-size="23" text-anchor="middle">Stop</text>
+<path d="M55 385v20h694v-20" fill="none" stroke="#79f1c8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="401" y="465" fill="#79f1c8" font-weight="600" font-size="30" text-anchor="middle">5 data bytes</text>
+<text x="55" y="571" fill="#bcddd8" font-weight="500" font-size="26" text-anchor="start">Expected register value after the scan</text>
+</svg>

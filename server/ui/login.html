@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Portfolio editor</title>
+  <link rel="icon" href="/assets/mark.svg">
+  <link rel="stylesheet" href="/admin/theme.css">
+  <script defer src="/admin/login.js"></script>
+</head>
+<body class="entry">
+  <header class="mast"><div class="brand"><svg viewBox="0 0 66 33" aria-hidden="true"><path fill="#85f0cb" d="M6 1H34L29 8H4.5L6 1ZM3.8 12H26L21 19H11L9.8 24H24.5L19.5 31H0L3.8 12ZM36 1H45L39.9 24H55L50 31H23L31 20Z"/><circle cx="60" cy="27" r="4.5" fill="#85f0cb"/></svg> <span>Portfolio editor</span></div>
+    <a href="/">View portfolio <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 18 6M7 6h11v11"/></svg></a>
+  </header>
+  <main class="gate">
+    <div class="welcome">
+      <h1>Owner sign-in</h1>
+      <p>Enter your password to edit the portfolio.</p>
+      <form id="login" method="post" action="/admin/login">
+        <label for="password">Password</label>
+        <div class="password-wrap">
+          <input type="password" id="password" name="password" autocomplete="current-password" required maxlength="256">
+          <button type="button" id="reveal" aria-label="Show password" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12q10-16 20 0-10 16-20 0ZM15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></svg></button>
+        </div>
+        <p role="alert" id="login-error"></p>
+        <button class="solid" type="submit">Sign in <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+      </form>
+    </div>
+    <div class="trace" aria-hidden="true">
+      <svg viewBox="0 0 560 560" fill="none">
+        <defs>
+          <pattern id="grid" width="35" height="35" patternUnits="userSpaceOnUse">
+            <path stroke="#70d1b6" stroke-opacity=".24" d="M0 35V0h35"/>
+          </pattern>
+          <clipPath id="lens"><circle cx="280" cy="280" r="224"/></clipPath>
+        </defs>
+        <circle cx="280" cy="280" r="263" stroke="#73c6bb" stroke-width=".8"/>
+        <circle cx="280" cy="280" r="245" stroke="#81d5c3" stroke-width="10" stroke-dasharray="1 6.7"/>
+        <circle cx="280" cy="280" r="224" fill="url(#grid)" stroke="#559c94"/>
+        <g clip-path="url(#lens)">
+          <path stroke="#559c94" stroke-dasharray="4 4" d="M0 280h560M280 0v560"/>
+          <path id="waveA" d="M0 280Q70 80 140 280T280 280T420 280T560 280" stroke="#85f0cb" stroke-width="4"/>
+          <path id="waveB" d="M0 280Q70 480 140 280T280 280T420 280T560 280" stroke="#ffbf7e" stroke-width="3"/>
+        </g>
+        <g class="dial"><circle cx="280" cy="280" r="263" stroke="#85f0cb" stroke-dasharray="116 320 12 124 35 1045" stroke-width="5"/>
+          <circle cx="280" cy="17" r="7" fill="#ffbf7e"/></g>
+      </svg>
+    </div>
+  </main>
+</body>
+</html>

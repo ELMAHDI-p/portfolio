@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" font-family="Arial,sans-serif">
+<rect width="960" height="630" fill="#06343b"/>
+<text x="54" y="67" fill="#f2fdfa" font-weight="700" font-size="38" text-anchor="start">Worst-case response in the trace</text>
+<circle cx="60" cy="109" r="7" fill="#ffb46d"/>
+<text x="78" y="118" fill="#f2fdfa" font-weight="500" font-size="25" text-anchor="start">No protocol</text>
+<circle cx="287" cy="109" r="7" fill="#79f1c8"/>
+<text x="305" y="118" fill="#f2fdfa" font-weight="500" font-size="25" text-anchor="start">Priority inheritance</text>
+<circle cx="570" cy="109" r="7" fill="#e7f8f8"/>
+<text x="588" y="118" fill="#f2fdfa" font-weight="500" font-size="25" text-anchor="start">Deadline</text>
+<text x="56" y="202" fill="#f2fdfa" font-weight="600" font-size="27" text-anchor="start">Data</text>
+<rect x="205" y="171" width="428.75000000000006" height="17" fill="#ffb46d" rx="5"/>
+<rect x="205" y="196" width="245.00000000000003" height="17" fill="#79f1c8" rx="5"/>
+<path d="M511.25 163L511.25 221" fill="none" stroke="#e7f8f8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="644.75" y="186" fill="#ffb46d" font-weight="500" font-size="22" text-anchor="start">175</text>
+<text x="461" y="212" fill="#79f1c8" font-weight="500" font-size="22" text-anchor="start">100</text>
+<text x="56" y="297" fill="#f2fdfa" font-weight="600" font-size="27" text-anchor="start">Control</text>
+<rect x="205" y="266" width="551.25" height="17" fill="#ffb46d" rx="5"/>
+<rect x="205" y="291" width="306.25" height="17" fill="#79f1c8" rx="5"/>
+<path d="M817.5 258L817.5 316" fill="none" stroke="#e7f8f8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="767.25" y="281" fill="#ffb46d" font-weight="500" font-size="22" text-anchor="start">225</text>
+<text x="522.25" y="307" fill="#79f1c8" font-weight="500" font-size="22" text-anchor="start">125</text>
+<text x="56" y="392" fill="#f2fdfa" font-weight="600" font-size="27" text-anchor="start">Radio</text>
+<rect x="205" y="361" width="245.00000000000003" height="17" fill="#ffb46d" rx="5"/>
+<rect x="205" y="386" width="490.00000000000006" height="17" fill="#79f1c8" rx="5"/>
+<path d="M817.5 353L817.5 411" fill="none" stroke="#e7f8f8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="461" y="376" fill="#ffb46d" font-weight="500" font-size="22" text-anchor="start">100</text>
+<text x="706" y="402" fill="#79f1c8" font-weight="500" font-size="22" text-anchor="start">200</text>
+<text x="56" y="487" fill="#f2fdfa" font-weight="600" font-size="27" text-anchor="start">Camera</text>
+<rect x="205" y="456" width="306.25" height="17" fill="#ffb46d" rx="5"/>
+<rect x="205" y="481" width="551.25" height="17" fill="#79f1c8" rx="5"/>
+<path d="M817.5 448L817.5 506" fill="none" stroke="#e7f8f8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="522.25" y="471" fill="#ffb46d" font-weight="500" font-size="22" text-anchor="start">125</text>
+<text x="767.25" y="497" fill="#79f1c8" font-weight="500" font-size="22" text-anchor="start">225</text>
+<text x="54" y="575" fill="#bcddd8" font-weight="500" font-size="26" text-anchor="start">Time in milliseconds over a 5 s simulation</text>
+</svg>

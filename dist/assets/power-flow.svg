@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" font-family="Arial,sans-serif">
+<rect width="960" height="630" fill="#06343b"/>
+<text x="54" y="67" fill="#f2fdfa" font-weight="700" font-size="38" text-anchor="start">Voltage at the receiving bus</text>
+<circle cx="60" cy="109" r="7" fill="#79f1c8"/>
+<text x="78" y="118" fill="#f2fdfa" font-weight="500" font-size="25" text-anchor="start">Two-bus PowerWorld simulation</text>
+<path d="M108 144L108 510" fill="none" stroke="#27545b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="108" y="549" fill="#bcddd8" font-weight="500" font-size="24" text-anchor="middle">0</text>
+<path d="M256 144L256 510" fill="none" stroke="#27545b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="256" y="549" fill="#bcddd8" font-weight="500" font-size="24" text-anchor="middle">10</text>
+<path d="M404 144L404 510" fill="none" stroke="#27545b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="404" y="549" fill="#bcddd8" font-weight="500" font-size="24" text-anchor="middle">20</text>
+<path d="M552 144L552 510" fill="none" stroke="#27545b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="552" y="549" fill="#bcddd8" font-weight="500" font-size="24" text-anchor="middle">30</text>
+<path d="M700 144L700 510" fill="none" stroke="#27545b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="700" y="549" fill="#bcddd8" font-weight="500" font-size="24" text-anchor="middle">40</text>
+<path d="M848 144L848 510" fill="none" stroke="#27545b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="848" y="549" fill="#bcddd8" font-weight="500" font-size="24" text-anchor="middle">50</text>
+<path d="M108 470.00000000000006L890 470.00000000000006" fill="none" stroke="#27545b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="478.00000000000006" fill="#bcddd8" font-weight="500" font-size="24" text-anchor="end">0.6</text>
+<path d="M108 390.00000000000006L890 390.00000000000006" fill="none" stroke="#27545b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="398.00000000000006" fill="#bcddd8" font-weight="500" font-size="24" text-anchor="end">0.7</text>
+<path d="M108 310L890 310" fill="none" stroke="#27545b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="318" fill="#bcddd8" font-weight="500" font-size="24" text-anchor="end">0.8</text>
+<path d="M108 230L890 230" fill="none" stroke="#27545b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="238" fill="#bcddd8" font-weight="500" font-size="24" text-anchor="end">0.9</text>
+<path d="M108 150.00000000000006L890 150.00000000000006" fill="none" stroke="#27545b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="89" y="158.00000000000006" fill="#bcddd8" font-weight="500" font-size="24" text-anchor="end">1.0</text>
+<path d="M108.0,150.0 122.8,152.4 137.6,154.9 152.4,157.4 167.2,159.9 182.0,162.5 196.8,165.2 211.6,167.9 226.4,170.6 241.2,173.4 256.0,176.3 270.8,179.2 285.6,182.1 300.4,185.1 315.2,188.2 330.0,191.3 344.8,194.5 359.6,197.8 374.4,201.1 389.2,204.6 404.0,208.0 418.8,211.6 433.6,215.2 448.4,219.0 463.2,222.8 478.0,226.7 492.8,230.7 507.6,234.9 522.4,239.1 537.2,243.4 552.0,247.9 566.8,252.5 581.6,257.3 596.4,262.2 611.2,267.3 626.0,272.5 640.8,278.0 655.6,283.6 670.4,289.5 685.2,295.6 700.0,302.0 714.8,308.8 729.6,315.9 744.4,323.4 759.2,331.4 774.0,339.9 788.8,349.2 803.6,359.3 818.4,370.5 833.2,383.1 848.0,398.0 862.8,416.6 877.6,444.6 883.5,467.6 884.3,474.7 884.4,477.3" fill="none" stroke="#79f1c8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="884.408" cy="477.3496" r="10" fill="#ffb46d"/>
+<text x="812" y="470" fill="#ffb46d" font-weight="700" font-size="30" text-anchor="end">52.46 MW</text>
+<text x="104" y="602" fill="#bcddd8" font-weight="500" font-size="26" text-anchor="start">Active load in MW</text>
+<text x="130" y="465" fill="#bcddd8" font-weight="500" font-size="24" text-anchor="start">Voltage in per unit</text>
+</svg>

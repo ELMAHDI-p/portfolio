@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" font-family="Arial,sans-serif">
+<rect width="960" height="630" fill="#06343b"/>
+<text x="54" y="67" fill="#f2fdfa" font-weight="700" font-size="38" text-anchor="start">Where the 1D CNN went wrong</text>
+<text x="54" y="114" fill="#bcddd8" font-weight="500" font-size="26" text-anchor="start">Rows show the true class. Columns show predictions.</text>
+<text x="300" y="179" fill="#f2fdfa" font-weight="600" font-size="25" text-anchor="middle">Healthy</text>
+<text x="53" y="246" fill="#f2fdfa" font-weight="600" font-size="26" text-anchor="start">Healthy</text>
+<rect x="221" y="200" width="158" height="80" fill="#79f1c8" rx="8"/>
+<text x="300" y="254" fill="#06343b" font-weight="700" font-size="34" text-anchor="middle">2964</text>
+<rect x="387" y="200" width="158" height="80" fill="#27545b" rx="8"/>
+<text x="466" y="254" fill="#bcddd8" font-weight="700" font-size="34" text-anchor="middle">0</text>
+<rect x="553" y="200" width="158" height="80" fill="#27545b" rx="8"/>
+<text x="632" y="254" fill="#bcddd8" font-weight="700" font-size="34" text-anchor="middle">0</text>
+<rect x="719" y="200" width="158" height="80" fill="#27545b" rx="8"/>
+<text x="798" y="254" fill="#bcddd8" font-weight="700" font-size="34" text-anchor="middle">0</text>
+<text x="466" y="179" fill="#f2fdfa" font-weight="600" font-size="25" text-anchor="middle">Inner ring</text>
+<text x="53" y="335" fill="#f2fdfa" font-weight="600" font-size="26" text-anchor="start">Inner ring</text>
+<rect x="221" y="289" width="158" height="80" fill="#27545b" rx="8"/>
+<text x="300" y="343" fill="#bcddd8" font-weight="700" font-size="34" text-anchor="middle">0</text>
+<rect x="387" y="289" width="158" height="80" fill="#79f1c8" rx="8"/>
+<text x="466" y="343" fill="#06343b" font-weight="700" font-size="34" text-anchor="middle">434</text>
+<rect x="553" y="289" width="158" height="80" fill="#27545b" rx="8"/>
+<text x="632" y="343" fill="#bcddd8" font-weight="700" font-size="34" text-anchor="middle">0</text>
+<rect x="719" y="289" width="158" height="80" fill="#ffb46d" rx="8"/>
+<text x="798" y="343" fill="#06343b" font-weight="700" font-size="34" text-anchor="middle">2365</text>
+<text x="632" y="179" fill="#f2fdfa" font-weight="600" font-size="25" text-anchor="middle">Outer ring</text>
+<text x="53" y="424" fill="#f2fdfa" font-weight="600" font-size="26" text-anchor="start">Outer ring</text>
+<rect x="221" y="378" width="158" height="80" fill="#27545b" rx="8"/>
+<text x="300" y="432" fill="#bcddd8" font-weight="700" font-size="34" text-anchor="middle">0</text>
+<rect x="387" y="378" width="158" height="80" fill="#ffb46d" rx="8"/>
+<text x="466" y="432" fill="#06343b" font-weight="700" font-size="34" text-anchor="middle">2767</text>
+<rect x="553" y="378" width="158" height="80" fill="#79f1c8" rx="8"/>
+<text x="632" y="432" fill="#06343b" font-weight="700" font-size="34" text-anchor="middle">35</text>
+<rect x="719" y="378" width="158" height="80" fill="#27545b" rx="8"/>
+<text x="798" y="432" fill="#bcddd8" font-weight="700" font-size="34" text-anchor="middle">0</text>
+<text x="798" y="179" fill="#f2fdfa" font-weight="600" font-size="25" text-anchor="middle">Balls</text>
+<text x="53" y="513" fill="#f2fdfa" font-weight="600" font-size="26" text-anchor="start">Balls</text>
+<rect x="221" y="467" width="158" height="80" fill="#27545b" rx="8"/>
+<text x="300" y="521" fill="#bcddd8" font-weight="700" font-size="34" text-anchor="middle">0</text>
+<rect x="387" y="467" width="158" height="80" fill="#27545b" rx="8"/>
+<text x="466" y="521" fill="#bcddd8" font-weight="700" font-size="34" text-anchor="middle">0</text>
+<rect x="553" y="467" width="158" height="80" fill="#27545b" rx="8"/>
+<text x="632" y="521" fill="#bcddd8" font-weight="700" font-size="34" text-anchor="middle">0</text>
+<rect x="719" y="467" width="158" height="80" fill="#79f1c8" rx="8"/>
+<text x="798" y="521" fill="#06343b" font-weight="700" font-size="34" text-anchor="middle">2802</text>
+<text x="54" y="602" fill="#bcddd8" font-weight="500" font-size="25" text-anchor="start">Test windows across three runs</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" font-family="Arial,sans-serif">
+<rect width="960" height="630" fill="#06343b"/>
+<text x="54" y="67" fill="#f2fdfa" font-weight="700" font-size="38" text-anchor="start">Task placement on two processors</text>
+<text x="55" y="113" fill="#bcddd8" font-weight="500" font-size="28" text-anchor="start">Processor utilization</text>
+<text x="55" y="197" fill="#f2fdfa" font-weight="600" font-size="28" text-anchor="start">Initial CPU A</text>
+<rect x="55" y="222" width="840" height="30" fill="#27545b" rx="6"/>
+<rect x="55" y="222" width="771.75" height="30" fill="#ffb46d" rx="6"/>
+<text x="895" y="197" fill="#ffb46d" font-weight="700" font-size="32" text-anchor="end">147%</text>
+<path d="M580 212L580 262" fill="none" stroke="#f2fdfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="55" y="322" fill="#f2fdfa" font-weight="600" font-size="28" text-anchor="start">Rebalanced CPU B</text>
+<rect x="55" y="347" width="840" height="30" fill="#27545b" rx="6"/>
+<rect x="55" y="347" width="378" height="30" fill="#79f1c8" rx="6"/>
+<text x="895" y="322" fill="#79f1c8" font-weight="700" font-size="32" text-anchor="end">72%</text>
+<path d="M580 337L580 387" fill="none" stroke="#f2fdfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="55" y="447" fill="#f2fdfa" font-weight="600" font-size="28" text-anchor="start">Rebalanced CPU A</text>
+<rect x="55" y="472" width="840" height="30" fill="#27545b" rx="6"/>
+<rect x="55" y="472" width="420" height="30" fill="#79f1c8" rx="6"/>
+<text x="895" y="447" fill="#79f1c8" font-weight="700" font-size="32" text-anchor="end">80%</text>
+<path d="M580 462L580 512" fill="none" stroke="#f2fdfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="579" y="573" fill="#bcddd8" font-weight="500" font-size="24" text-anchor="middle">100% capacity</text>
+</svg>

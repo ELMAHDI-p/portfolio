@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" font-family="Arial,sans-serif">
+<rect width="960" height="630" fill="#06343b"/>
+<text x="54" y="67" fill="#f2fdfa" font-weight="700" font-size="38" text-anchor="start">Unseen bearing fault severity</text>
+<text x="54" y="115" fill="#bcddd8" font-weight="500" font-size="27" text-anchor="start">Classification accuracy across three runs</text>
+<text x="55" y="197" fill="#f2fdfa" font-weight="600" font-size="29" text-anchor="start">1D CNN</text>
+<rect x="55" y="222" width="824" height="34" fill="#27545b" rx="8"/>
+<rect x="55" y="222" width="453.2" height="34" fill="#79f1c8" rx="8"/>
+<text x="878" y="197" fill="#79f1c8" font-weight="700" font-size="34" text-anchor="end">55%</text>
+<text x="55" y="320" fill="#f2fdfa" font-weight="600" font-size="29" text-anchor="start">LSTM</text>
+<rect x="55" y="345" width="824" height="34" fill="#27545b" rx="8"/>
+<rect x="55" y="345" width="469.68" height="34" fill="#79f1c8" rx="8"/>
+<text x="878" y="320" fill="#79f1c8" font-weight="700" font-size="34" text-anchor="end">57%</text>
+<text x="55" y="443" fill="#f2fdfa" font-weight="600" font-size="29" text-anchor="start">Random forest</text>
+<rect x="55" y="468" width="824" height="34" fill="#27545b" rx="8"/>
+<rect x="55" y="468" width="346.08" height="34" fill="#ffb46d" rx="8"/>
+<text x="878" y="443" fill="#ffb46d" font-weight="700" font-size="34" text-anchor="end">42%</text>
+<text x="55" y="582" fill="#bcddd8" font-weight="500" font-size="25" text-anchor="start">CWRU bearing data</text>
+</svg>
